@@ -1,0 +1,12 @@
+schema_version = "2"
+img_files = [ "saltis_skärmdump_vit.jpg",]
+release_date = "2026-12-31"
+version = "1.0.0"
+country_code = "SE"
+factual = true
+description = ""
+display_name = "Saltsjobanan Stockholm"
+name = "Saltsjobanan Stockholm"
+signal_position = "left"
+author = "Kristian Zarębski"
+contributors = []

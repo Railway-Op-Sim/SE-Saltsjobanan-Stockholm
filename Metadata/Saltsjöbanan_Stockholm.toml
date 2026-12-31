@@ -1,11 +1,12 @@
 schema_version = "2"
-img_files = [ "saltis_skärmdump_vit.jpg",]
-graphic_files = [ "concourse.bmp",]
+img_files = ["saltis_skärmdump_vit.jpg"]
+graphic_files = ["concourse.bmp"]
 rly_file = "Saltsjöbanan_Stockholm.rly"
-ttb_files = [ "Saltsjöbanan_Stockholm_timetable.ttb",]
-doc_files = [ "README.pdf",]
+ttb_files = ["Saltsjöbanan_Stockholm_timetable.ttb"]
+doc_files = ["README.pdf"]
 release_date = "2026-12-31"
 version = "1.0.0"
+year = 2026
 country_code = "SE"
 factual = true
 description = "Simulation covering the Saltsjöbanan railway running from Stockholm to the south-east"
